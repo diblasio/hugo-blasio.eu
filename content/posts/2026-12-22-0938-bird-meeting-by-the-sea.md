@@ -24,4 +24,7 @@ camera: "FUJIFILMFILM X-T4"
 lens: "XF16-55mmF2.8 R LM WR"
 exposureCompensation: 0
 location: "Vero Beach, Florida, United States"
+mastodon_thread: "https://diblasio.social/@david/117831809927682353"
+bluesky_thread: "at://did:plc:itx2ehfwhmij6tf55kxjt3ef/app.bsky.feed.post/3n5burfohia2m"
+bluesky_url: "https://bsky.app/profile/blasio.eu/post/3n5burfohia2m"
 ---
